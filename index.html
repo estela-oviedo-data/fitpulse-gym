@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FitPulse: gimnasio con clases de funcional, spinning, boxeo y yoga. Consultá horarios, planes y calculá tu IMC.">
+  <title>FitPulse · Gimnasio y clases grupales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="#" class="logo">FIT<span>PULSE</span></a>
+    <a href="#planes" class="nav-cta">Probar una clase gratis</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1 class="gigante">MOVETE<br>MÁS<br>FUERTE</h1>
+      <div class="hero-lado">
+        <p>Clases grupales todo el día, entrenadores que te corrigen la técnica y un plan que se adapta a vos.</p>
+        <div class="pulso" aria-hidden="true">
+          <svg viewBox="0 0 300 60"><polyline id="ecg" points="0,30 60,30 75,10 90,50 105,5 120,55 135,30 300,30"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cinta en movimiento -->
+    <div class="cinta" aria-hidden="true">
+      <div class="cinta-texto">FUNCIONAL ✦ SPINNING ✦ BOXEO ✦ YOGA ✦ CROSSFIT ✦ FUNCIONAL ✦ SPINNING ✦ BOXEO ✦ YOGA ✦ CROSSFIT ✦</div>
+    </div>
+
+    <section class="horario">
+      <h2>Horarios de la semana</h2>
+      <div class="dias" id="dias" role="group" aria-label="Elegir día"></div>
+      <ul class="clases" id="clases"></ul>
+    </section>
+
+    <section class="imc">
+      <h2>Calculá tu IMC</h2>
+      <form id="formImc" class="imc-form">
+        <label>Peso (kg) <input type="number" id="peso" min="20" max="300" step="0.1" required></label>
+        <label>Altura (cm) <input type="number" id="altura" min="100" max="250" required></label>
+        <button type="submit">Calcular IMC</button>
+      </form>
+      <div class="resultado" id="resultado" role="status">
+        <span class="numero" id="imcNumero">--</span>
+        <span id="imcTexto">Completá tus datos para ver el resultado.</span>
+      </div>
+      <div class="escala" aria-hidden="true"><span id="marcador"></span></div>
+      <small>El IMC es una referencia general; consultá con un profesional de la salud.</small>
+    </section>
+
+    <section class="planes" id="planes">
+      <h2>Planes</h2>
+      <label class="switch">
+        <span>Mensual</span>
+        <input type="checkbox" id="anual">
+        <span class="slider" aria-hidden="true"></span>
+        <span>Anual <em>-20%</em></span>
+      </label>
+      <div class="tarjetas" id="tarjetas"></div>
+    </section>
+  </main>
+
+  <footer class="pie">FitPulse · Proyecto de práctica de HTML, CSS y JavaScript</footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
